@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-950: #101411;
+  --color-ink-900: #171d19;
+  --color-ink-850: #1d2520;
+  --color-ink-800: #252e28;
+  --color-ink-700: #39453d;
+  --color-paper: #f3f5f0;
+  --color-paper-2: #e8ece6;
+  --color-muted: #99a59b;
+  --color-lime-50: #f2ffd9;
+  --color-lime-100: #e1ffad;
+  --color-lime-300: #c3f56a;
+  --color-lime-400: #a7e746;
+  --color-lime-500: #8bcf2f;
+  --color-lime-700: #517d19;
+  --color-amber-50: #fff5dc;
+  --color-amber-300: #f3c65e;
+  --color-amber-700: #9c6a12;
+  --color-red-50: #fff0ec;
+  --color-red-300: #f18d77;
+  --color-red-700: #a63b2c;
+  --font-sans: "IBM Plex Sans", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "Cascadia Code", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color: #202821;
+  background: #f3f5f0;
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+body { min-width: 320px; min-height: 100vh; margin: 0; }
+button, select, a { -webkit-tap-highlight-color: transparent; }
+button, input, select, textarea { font: inherit; }
+:focus-visible { outline: 2px solid #a7e746; outline-offset: 2px; }
+::selection { color: #101411; background: #c3f56a; }
